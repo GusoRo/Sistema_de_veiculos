@@ -11,6 +11,12 @@ public class Moto {
         this.marca = marca;
     }
 
+    
+    public Moto(String cor, String modelo){
+        this.cor = cor;
+        this.modelo = modelo;
+    }    
+
     @Override
     public String toString() {
         return marca + "\n" + modelo + "\n" + ano + "\n" + cor + "\n";
