@@ -9,6 +9,10 @@ public class Bicicleta {
         this.fabricante = fabricante;
     }
 
+    public Bicicleta(String modelo, int ano, String fabricante){
+        this.modelo = modelo;
+    }    
+
     @Override
     public String toString() {
         return fabricante + "\n" + ano + "\n" + modelo + "\n";
