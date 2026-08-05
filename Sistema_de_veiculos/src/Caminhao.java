@@ -11,6 +11,10 @@ public class Caminhao {
         this.marca = marca;
     }
 
+    public Caminhao(int pesomax, String marca){
+        this.pesomax = pesomax;
+        this.marca = marca;
+    }
     @Override
     public String toString() {
         return marca + "\n" + modelo + "\n" + pesomax + "KG" + "\n" + cor + "\n";
